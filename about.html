@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Group 4</title>
+</head>
+<style>
+  *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.container{
+    width:100%;
+    padding: 30px 12px;
+    
+}
+.call_to_btn{
+    padding: 16px 20px;
+background: gold;
+display: flex;
+align-items: center;
+justify-content: space-between;
+border: none;
+outline: none;
+gap: 7px;
+border-radius: 5px;
+transition: all 0.5s ease-out;
+cursor: pointer;
+color: aliceblue;
+
+}
+.call_to_btn span{
+font-size: 15px;
+font-weight: 300;
+color: aliceblue;
+}
+.call_to_btn:hover{
+ transform: translateY(-12px);
+}
+.text{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    flex-direction: column;
+    padding: 20px 70px;
+}
+.text h2{
+font-size: 28px;
+font-weight: 400;
+margin-bottom: 7px;
+}
+.text p{
+    text-align: center;
+   padding: 16px 50px;
+}
+p{
+    font-family: cursive;
+    color: rgb(17, 17, 71);
+}
+nav{
+display: flex;
+align-items: center;
+justify-content: space-around;
+background:transparent;
+border-bottom: 2px solid rgb(14, 30, 44);
+}
+.logo{
+    color: rgb(14, 30, 44);
+    text-decoration: none;
+    font-size: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+}
+.navbar-menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    font-size: 18px;
+    font-weight: 400;
+}
+.navbar-menu li{
+    list-style: none;
+
+}
+.navbar-menu li a{
+    text-decoration: none;
+    color: rgb(14, 30, 44);
+}
+
+.about_section{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    padding-top:60px;
+}
+.text-edu{
+ width: 60%;
+ padding: 10px 20px;
+}
+
+.about_section button{
+    margin-top: 70px;
+}
+@media (max-width:720px) {
+
+    nav{
+flex-direction: column;
+gap: 8px;
+}
+
+.call_to_btn{
+    padding: 14px 18px;
+}
+
+.about_section{
+    flex-direction: column;
+    padding-top:20px;
+}
+.about_section .about_img-box img{ 
+width: 450px;
+}
+
+.about_section button{
+    margin-top: 30px;
+}
+
+.call_to_btn:hover{
+ transform: translateY(-6px);
+}
+.text{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+    flex-direction: column;
+    padding: 20px 2px;
+}
+.text h2{
+font-size: 28px;
+}
+.about_section p{
+    text-align: left;
+}
+
+
+}
+
+</style>
+<body>
+  <header class="">
+        <nav class="container">
+          <a class="logo" href="./index.html">
+            <img src="images/logo.png" alt="">
+            <span>
+              GURU
+            </span>
+          </a>
+        
+          <ul class="navbar-menu">
+                <li class="nav-item active">
+                  <a class="nav-link" href="./index.html"> Home </a>
+                </li>
+                <li class="nav-item ">
+                  <a class="nav-link" href="./about.html"> About </a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="./contact.html">Contact Us</a>
+                </li>
+
+           </ul>
+             
+        </nav>
+    </header>
+    <section class="about_section container">
+    <div class="text">
+      <h2>
+        About Us
+      </h2>
+      <p>
+        We are Group 4, a dynamic team of passionate students from Visual Art 3A dedicated to learning through hands-on projects.
+
+Our diverse group brings together strengths in research, design, coding, and creative problem-solving. Collaborating closely, we've poured creativity and hard work into this project to explore Html.
+
+Driven by curiosity we're excited to share our journey and insights with you today!
+
+      </p>
+      </div>
+      <div class="about_img-box">
+        <img src="images/kids.jpg" alt="" class="img-fluid w-100">
+      </div>
+      <button class="call_to_btn">
+          <span>
+            Learn More
+          </span>
+          <img src="images/right-arrow.png" alt="">
+        </button>
+  </section>
+    <section class="footer_section">
+      Copyright © 2026 All Rights Reserved By Group 4
+  </section>
+</body>
+</html>
